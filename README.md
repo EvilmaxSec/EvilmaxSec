@@ -78,7 +78,7 @@
   <a href="https://www.linkedin.com/in/EvilmaxSec">
     <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="https://tryhackme.com/p/EvilmaxSec">
+  <a href="https://tryhackme.com/p/D3xTuR3">
     <img alt="TryHackMe" src="https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white" />
   </a>
   <a href="https://www.hackthebox.com/home/users/profile/Evilmaxsec">
